@@ -395,7 +395,7 @@ export default function Auth() {
 
   return (
     <Dialog open onOpenChange={(open) => !open && navigate("/")}>
-      <DialogContent className="max-w-md gap-0 overflow-hidden p-0" showCloseButton>
+      <DialogContent className="max-w-md gap-0 p-0" showCloseButton>
         {/* ---------- Animated header (Dribbble "Login Web Animation" style) ---------- */}
         <div className="relative isolate overflow-hidden bg-gradient-to-br from-indigo-950 via-violet-950 to-slate-950 px-8 pb-9 pt-8">
           {/* drifting color blobs */}
