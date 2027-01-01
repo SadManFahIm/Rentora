@@ -99,7 +99,7 @@ export default function Navbar() {
     );
 
   return (
-    <nav className="sticky top-0 z-[100] border-b border-border bg-card/95 backdrop-blur-md">
+    <nav className="sticky top-0 z-45 border-b border-border bg-card/95 backdrop-blur-md">
       <div className="flex h-16 items-center justify-between px-4 md:px-6 lg:px-8">
         <div
           className="flex shrink-0 cursor-pointer items-center gap-2"
